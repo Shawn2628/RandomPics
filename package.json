@@ -1,0 +1,11 @@
+{
+    "name": "RandomPics",
+    "version": "1.0.0",
+    "main": "tailwind.config.js",
+    "scripts": {
+        "build": "npx tailwindcss -i ./src/RandomPics.css -o ./src/output.css --minify"
+    },
+    "author": "",
+    "license": "ISC",
+    "description": ""
+}
